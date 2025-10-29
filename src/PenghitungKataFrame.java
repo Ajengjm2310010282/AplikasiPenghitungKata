@@ -25,21 +25,463 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jPanel1 = new javax.swing.JPanel();
+        jPanel2 = new javax.swing.JPanel();
+        lbluJdul = new javax.swing.JLabel();
+        jLabel1 = new javax.swing.JLabel();
+        jPanel3 = new javax.swing.JPanel();
+        jLabel2 = new javax.swing.JLabel();
+        jPanel5 = new javax.swing.JPanel();
+        panelKata = new javax.swing.JPanel();
+        lblKata = new javax.swing.JLabel();
+        lblOutputKata = new javax.swing.JLabel();
+        panelKarakter = new javax.swing.JPanel();
+        lblKarakter = new javax.swing.JLabel();
+        lblOutputKarakter = new javax.swing.JLabel();
+        panelParagraf = new javax.swing.JPanel();
+        jLabel6 = new javax.swing.JLabel();
+        lblOutputParagraf = new javax.swing.JLabel();
+        panelKarakterNo = new javax.swing.JPanel();
+        lblKarakterNo = new javax.swing.JLabel();
+        lblOutputKarakterNo = new javax.swing.JLabel();
+        PanelKalimat = new javax.swing.JPanel();
+        lblKalimat = new javax.swing.JLabel();
+        lblOutputKalimat = new javax.swing.JLabel();
+        jPanel9 = new javax.swing.JPanel();
+        btHitung = new javax.swing.JButton();
+        btnReset = new javax.swing.JButton();
+        btnSimpanFile = new javax.swing.JButton();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txtAreaInput = new javax.swing.JTextArea();
+        panelPencarian = new javax.swing.JPanel();
+        lblPencarian = new javax.swing.JLabel();
+        txtPencarian = new javax.swing.JTextField();
+        btnCariKata = new javax.swing.JButton();
+        jPanel4 = new javax.swing.JPanel();
+        panelHasil = new javax.swing.JPanel();
+        lblOutputPencarian = new javax.swing.JLabel();
+        txt = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 489, Short.MAX_VALUE)
+        jPanel1.setBackground(new java.awt.Color(190, 223, 196));
+        jPanel1.setForeground(new java.awt.Color(255, 255, 255));
+
+        jPanel2.setBackground(new java.awt.Color(181, 201, 141));
+        jPanel2.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        lbluJdul.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        lbluJdul.setForeground(new java.awt.Color(255, 255, 255));
+        lbluJdul.setText("Aplikasi Penghitung Kata");
+
+        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
+        jPanel2.setLayout(jPanel2Layout);
+        jPanel2Layout.setHorizontalGroup(
+            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel2Layout.createSequentialGroup()
+                .addGap(329, 329, 329)
+                .addComponent(lbluJdul)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 477, Short.MAX_VALUE)
+        jPanel2Layout.setVerticalGroup(
+            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(lbluJdul, javax.swing.GroupLayout.DEFAULT_SIZE, 28, Short.MAX_VALUE)
         );
+
+        jLabel1.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        jLabel1.setText("Input Teks :");
+
+        jPanel3.setBackground(new java.awt.Color(175, 196, 124));
+
+        jLabel2.setFont(new java.awt.Font("JetBrains Mono NL ExtraBold", 1, 13)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel2.setText("Hasil Perhitungan");
+
+        javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
+        jPanel5.setLayout(jPanel5Layout);
+        jPanel5Layout.setHorizontalGroup(
+            jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 168, Short.MAX_VALUE)
+        );
+        jPanel5Layout.setVerticalGroup(
+            jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 0, Short.MAX_VALUE)
+        );
+
+        panelKata.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(255, 255, 255), 2, true));
+
+        lblKata.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        lblKata.setText("KATA");
+
+        lblOutputKata.setFont(new java.awt.Font("Eras Demi ITC", 0, 18)); // NOI18N
+
+        javax.swing.GroupLayout panelKataLayout = new javax.swing.GroupLayout(panelKata);
+        panelKata.setLayout(panelKataLayout);
+        panelKataLayout.setHorizontalGroup(
+            panelKataLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKataLayout.createSequentialGroup()
+                .addContainerGap(36, Short.MAX_VALUE)
+                .addComponent(lblOutputKata, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(51, 51, 51))
+            .addGroup(panelKataLayout.createSequentialGroup()
+                .addGap(59, 59, 59)
+                .addComponent(lblKata)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        panelKataLayout.setVerticalGroup(
+            panelKataLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKataLayout.createSequentialGroup()
+                .addComponent(lblKata, javax.swing.GroupLayout.PREFERRED_SIZE, 17, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(12, 12, 12)
+                .addComponent(lblOutputKata, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(13, Short.MAX_VALUE))
+        );
+
+        panelKarakter.setPreferredSize(new java.awt.Dimension(173, 109));
+
+        lblKarakter.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        lblKarakter.setText("KARAKTER (spasi)");
+
+        lblOutputKarakter.setFont(new java.awt.Font("Eras Demi ITC", 0, 18)); // NOI18N
+
+        javax.swing.GroupLayout panelKarakterLayout = new javax.swing.GroupLayout(panelKarakter);
+        panelKarakter.setLayout(panelKarakterLayout);
+        panelKarakterLayout.setHorizontalGroup(
+            panelKarakterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKarakterLayout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(lblOutputKarakter, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(56, 56, 56))
+            .addGroup(panelKarakterLayout.createSequentialGroup()
+                .addGap(21, 21, 21)
+                .addComponent(lblKarakter)
+                .addContainerGap(27, Short.MAX_VALUE))
+        );
+        panelKarakterLayout.setVerticalGroup(
+            panelKarakterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKarakterLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(lblKarakter)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(lblOutputKarakter, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(17, Short.MAX_VALUE))
+        );
+
+        panelParagraf.setPreferredSize(new java.awt.Dimension(173, 109));
+
+        jLabel6.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        jLabel6.setText("PARAGRAF");
+
+        lblOutputParagraf.setFont(new java.awt.Font("Eras Bold ITC", 0, 18)); // NOI18N
+
+        javax.swing.GroupLayout panelParagrafLayout = new javax.swing.GroupLayout(panelParagraf);
+        panelParagraf.setLayout(panelParagrafLayout);
+        panelParagrafLayout.setHorizontalGroup(
+            panelParagrafLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelParagrafLayout.createSequentialGroup()
+                .addGroup(panelParagrafLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelParagrafLayout.createSequentialGroup()
+                        .addGap(53, 53, 53)
+                        .addComponent(lblOutputParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelParagrafLayout.createSequentialGroup()
+                        .addGap(44, 44, 44)
+                        .addComponent(jLabel6)))
+                .addContainerGap(38, Short.MAX_VALUE))
+        );
+        panelParagrafLayout.setVerticalGroup(
+            panelParagrafLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelParagrafLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel6)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(lblOutputParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(17, Short.MAX_VALUE))
+        );
+
+        lblKarakterNo.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        lblKarakterNo.setText("KARAKTER (no spasi)");
+
+        lblOutputKarakterNo.setFont(new java.awt.Font("Eras Bold ITC", 0, 18)); // NOI18N
+
+        javax.swing.GroupLayout panelKarakterNoLayout = new javax.swing.GroupLayout(panelKarakterNo);
+        panelKarakterNo.setLayout(panelKarakterNoLayout);
+        panelKarakterNoLayout.setHorizontalGroup(
+            panelKarakterNoLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKarakterNoLayout.createSequentialGroup()
+                .addGroup(panelKarakterNoLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelKarakterNoLayout.createSequentialGroup()
+                        .addGap(16, 16, 16)
+                        .addComponent(lblKarakterNo))
+                    .addGroup(panelKarakterNoLayout.createSequentialGroup()
+                        .addGap(43, 43, 43)
+                        .addComponent(lblOutputKarakterNo, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(14, Short.MAX_VALUE))
+        );
+        panelKarakterNoLayout.setVerticalGroup(
+            panelKarakterNoLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelKarakterNoLayout.createSequentialGroup()
+                .addComponent(lblKarakterNo)
+                .addGap(26, 26, 26)
+                .addComponent(lblOutputKarakterNo, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 3, Short.MAX_VALUE))
+        );
+
+        PanelKalimat.setPreferredSize(new java.awt.Dimension(173, 109));
+
+        lblKalimat.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        lblKalimat.setText("KALIMAT");
+
+        lblOutputKalimat.setFont(new java.awt.Font("Eras Demi ITC", 0, 18)); // NOI18N
+
+        javax.swing.GroupLayout PanelKalimatLayout = new javax.swing.GroupLayout(PanelKalimat);
+        PanelKalimat.setLayout(PanelKalimatLayout);
+        PanelKalimatLayout.setHorizontalGroup(
+            PanelKalimatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PanelKalimatLayout.createSequentialGroup()
+                .addGap(53, 53, 53)
+                .addGroup(PanelKalimatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblOutputKalimat, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblKalimat))
+                .addContainerGap(38, Short.MAX_VALUE))
+        );
+        PanelKalimatLayout.setVerticalGroup(
+            PanelKalimatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PanelKalimatLayout.createSequentialGroup()
+                .addComponent(lblKalimat)
+                .addGap(18, 18, 18)
+                .addComponent(lblOutputKalimat, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(11, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
+        jPanel3.setLayout(jPanel3Layout);
+        jPanel3Layout.setHorizontalGroup(
+            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel3Layout.createSequentialGroup()
+                        .addGap(6, 6, 6)
+                        .addComponent(panelKarakterNo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jPanel5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addGap(35, 35, 35)
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(panelKarakter, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(PanelKalimat, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(panelParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(panelKata, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(33, Short.MAX_VALUE))
+        );
+        jPanel3Layout.setVerticalGroup(
+            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel2)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(panelKata, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jPanel5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(panelKarakter, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(10, 10, 10)
+                .addComponent(panelKarakterNo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addComponent(panelParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(PanelKalimat, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(20, 20, 20))
+        );
+
+        jPanel9.setBackground(new java.awt.Color(230, 230, 250));
+
+        btHitung.setBackground(new java.awt.Color(102, 174, 154));
+        btHitung.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        btHitung.setForeground(new java.awt.Color(255, 255, 255));
+        btHitung.setText("Hitung");
+
+        btnReset.setBackground(new java.awt.Color(102, 174, 154));
+        btnReset.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
+        btnReset.setForeground(new java.awt.Color(255, 255, 255));
+        btnReset.setText("Reset");
+        btnReset.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnResetActionPerformed(evt);
+            }
+        });
+
+        btnSimpanFile.setBackground(new java.awt.Color(102, 174, 154));
+        btnSimpanFile.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        btnSimpanFile.setForeground(new java.awt.Color(255, 255, 255));
+        btnSimpanFile.setText("Simpan ke File");
+
+        javax.swing.GroupLayout jPanel9Layout = new javax.swing.GroupLayout(jPanel9);
+        jPanel9.setLayout(jPanel9Layout);
+        jPanel9Layout.setHorizontalGroup(
+            jPanel9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel9Layout.createSequentialGroup()
+                .addGap(37, 37, 37)
+                .addComponent(btHitung, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 46, Short.MAX_VALUE)
+                .addComponent(btnReset, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(32, 32, 32)
+                .addComponent(btnSimpanFile, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(35, 35, 35))
+        );
+        jPanel9Layout.setVerticalGroup(
+            jPanel9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel9Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGroup(jPanel9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnReset, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnSimpanFile, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btHitung, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(16, 16, 16))
+        );
+
+        txtAreaInput.setColumns(20);
+        txtAreaInput.setRows(5);
+        jScrollPane1.setViewportView(txtAreaInput);
+
+        panelPencarian.setBackground(new java.awt.Color(88, 165, 130));
+
+        lblPencarian.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        lblPencarian.setText("Pencarian Kata");
+
+        btnCariKata.setBackground(new java.awt.Color(153, 209, 149));
+        btnCariKata.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
+        btnCariKata.setForeground(new java.awt.Color(51, 51, 51));
+        btnCariKata.setText("Cari Kata");
+
+        javax.swing.GroupLayout panelPencarianLayout = new javax.swing.GroupLayout(panelPencarian);
+        panelPencarian.setLayout(panelPencarianLayout);
+        panelPencarianLayout.setHorizontalGroup(
+            panelPencarianLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelPencarianLayout.createSequentialGroup()
+                .addGap(13, 13, 13)
+                .addComponent(lblPencarian)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(txtPencarian, javax.swing.GroupLayout.PREFERRED_SIZE, 205, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 18, Short.MAX_VALUE)
+                .addComponent(btnCariKata)
+                .addContainerGap())
+        );
+        panelPencarianLayout.setVerticalGroup(
+            panelPencarianLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelPencarianLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(panelPencarianLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(txtPencarian)
+                    .addGroup(panelPencarianLayout.createSequentialGroup()
+                        .addGap(1, 1, 1)
+                        .addComponent(lblPencarian, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(btnCariKata, javax.swing.GroupLayout.DEFAULT_SIZE, 32, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+
+        jPanel4.setBackground(new java.awt.Color(230, 230, 250));
+        jPanel4.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+
+        panelHasil.setBackground(new java.awt.Color(175, 196, 124));
+
+        lblOutputPencarian.setBackground(new java.awt.Color(255, 255, 255));
+        lblOutputPencarian.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        lblOutputPencarian.setForeground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout panelHasilLayout = new javax.swing.GroupLayout(panelHasil);
+        panelHasil.setLayout(panelHasilLayout);
+        panelHasilLayout.setHorizontalGroup(
+            panelHasilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelHasilLayout.createSequentialGroup()
+                .addGap(12, 12, 12)
+                .addComponent(lblOutputPencarian, javax.swing.GroupLayout.DEFAULT_SIZE, 403, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+        panelHasilLayout.setVerticalGroup(
+            panelHasilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelHasilLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(lblOutputPencarian, javax.swing.GroupLayout.DEFAULT_SIZE, 34, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+
+        txt.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        txt.setText("Hasil Pencarian Kata ");
+
+        javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
+        jPanel4.setLayout(jPanel4Layout);
+        jPanel4Layout.setHorizontalGroup(
+            jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel4Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(txt)
+                .addGap(147, 147, 147))
+            .addGroup(jPanel4Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(panelHasil, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        jPanel4Layout.setVerticalGroup(
+            jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel4Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(txt)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(panelHasil, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(17, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(21, 21, 21)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(panelPencarian, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jLabel1)
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jPanel4, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(jPanel9, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 48, Short.MAX_VALUE)
+                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(20, 20, 20))
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(5, 5, 5)
+                .addComponent(jLabel1)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 272, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(jPanel9, javax.swing.GroupLayout.PREFERRED_SIZE, 52, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(panelPencarian, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(jPanel4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, 585, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(0, 18, Short.MAX_VALUE))
+        );
+
+        getContentPane().add(jPanel1, java.awt.BorderLayout.PAGE_START);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnResetActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnResetActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnResetActionPerformed
 
     /**
      * @param args the command line arguments
@@ -77,5 +519,41 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JPanel PanelKalimat;
+    private javax.swing.JButton btHitung;
+    private javax.swing.JButton btnCariKata;
+    private javax.swing.JButton btnReset;
+    private javax.swing.JButton btnSimpanFile;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanel2;
+    private javax.swing.JPanel jPanel3;
+    private javax.swing.JPanel jPanel4;
+    private javax.swing.JPanel jPanel5;
+    private javax.swing.JPanel jPanel9;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JLabel lblKalimat;
+    private javax.swing.JLabel lblKarakter;
+    private javax.swing.JLabel lblKarakterNo;
+    private javax.swing.JLabel lblKata;
+    private javax.swing.JLabel lblOutputKalimat;
+    private javax.swing.JLabel lblOutputKarakter;
+    private javax.swing.JLabel lblOutputKarakterNo;
+    private javax.swing.JLabel lblOutputKata;
+    private javax.swing.JLabel lblOutputParagraf;
+    private javax.swing.JLabel lblOutputPencarian;
+    private javax.swing.JLabel lblPencarian;
+    private javax.swing.JLabel lbluJdul;
+    private javax.swing.JPanel panelHasil;
+    private javax.swing.JPanel panelKarakter;
+    private javax.swing.JPanel panelKarakterNo;
+    private javax.swing.JPanel panelKata;
+    private javax.swing.JPanel panelParagraf;
+    private javax.swing.JPanel panelPencarian;
+    private javax.swing.JLabel txt;
+    private javax.swing.JTextArea txtAreaInput;
+    private javax.swing.JTextField txtPencarian;
     // End of variables declaration//GEN-END:variables
 }
