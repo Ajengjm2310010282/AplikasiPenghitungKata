@@ -26,12 +26,10 @@ public class PenghitungKataHelper {
             return 0;
         }
 
-        // Jika teks mengandung tanda baca
         if (teks.matches(".*[.!?].*")) {
             String[] kalimat = teks.trim().split("[.!?]+");
             return kalimat.length;
         } else {
-            // Jika tidak ada tanda baca, gunakan pemisah baris
             String[] kalimat = teks.trim().split("\\r?\\n+");
             return kalimat.length;
         }

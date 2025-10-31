@@ -37,7 +37,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
         lbluJdul = new javax.swing.JLabel();
         lblInput = new javax.swing.JLabel();
         jPanel3 = new javax.swing.JPanel();
-        jLabel2 = new javax.swing.JLabel();
+        lblPerhitungan = new javax.swing.JLabel();
         jPanel5 = new javax.swing.JPanel();
         panelKata = new javax.swing.JPanel();
         lblKata = new javax.swing.JLabel();
@@ -46,7 +46,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
         lblKarakter = new javax.swing.JLabel();
         lblOutputKarakter = new javax.swing.JLabel();
         panelParagraf = new javax.swing.JPanel();
-        jLabel6 = new javax.swing.JLabel();
+        lblParagraf = new javax.swing.JLabel();
         lblOutputParagraf = new javax.swing.JLabel();
         panelKarakterNo = new javax.swing.JPanel();
         lblKarakterNo = new javax.swing.JLabel();
@@ -67,7 +67,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
         jPanel4 = new javax.swing.JPanel();
         panelHasil = new javax.swing.JPanel();
         lblOutputPencarian = new javax.swing.JLabel();
-        txt = new javax.swing.JLabel();
+        lblHasilPencarianKata = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -100,9 +100,9 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
 
         jPanel3.setBackground(new java.awt.Color(175, 196, 124));
 
-        jLabel2.setFont(new java.awt.Font("JetBrains Mono NL ExtraBold", 1, 13)); // NOI18N
-        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel2.setText("Hasil Perhitungan");
+        lblPerhitungan.setFont(new java.awt.Font("JetBrains Mono NL ExtraBold", 1, 13)); // NOI18N
+        lblPerhitungan.setForeground(new java.awt.Color(255, 255, 255));
+        lblPerhitungan.setText("Hasil Perhitungan");
 
         javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
         jPanel5.setLayout(jPanel5Layout);
@@ -178,8 +178,8 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
 
         panelParagraf.setPreferredSize(new java.awt.Dimension(173, 109));
 
-        jLabel6.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel6.setText("PARAGRAF");
+        lblParagraf.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        lblParagraf.setText("PARAGRAF");
 
         lblOutputParagraf.setFont(new java.awt.Font("Tahoma", 1, 24)); // NOI18N
         lblOutputParagraf.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -192,14 +192,14 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
                 .addGap(44, 44, 44)
                 .addGroup(panelParagrafLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(lblOutputParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel6))
+                    .addComponent(lblParagraf))
                 .addContainerGap(46, Short.MAX_VALUE))
         );
         panelParagrafLayout.setVerticalGroup(
             panelParagrafLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(panelParagrafLayout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jLabel6)
+                .addComponent(lblParagraf)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(lblOutputParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 53, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(17, Short.MAX_VALUE))
@@ -276,7 +276,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addGap(35, 35, 35)
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblPerhitungan, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(panelKarakter, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(PanelKalimat, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(panelParagraf, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -287,7 +287,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jLabel2)
+                .addComponent(lblPerhitungan)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(panelKata, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
@@ -430,8 +430,8 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
                 .addContainerGap())
         );
 
-        txt.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
-        txt.setText("Hasil Pencarian Kata ");
+        lblHasilPencarianKata.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        lblHasilPencarianKata.setText("Hasil Pencarian Kata ");
 
         javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
         jPanel4.setLayout(jPanel4Layout);
@@ -439,7 +439,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
             jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel4Layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(txt)
+                .addComponent(lblHasilPencarianKata)
                 .addGap(147, 147, 147))
             .addGroup(jPanel4Layout.createSequentialGroup()
                 .addContainerGap()
@@ -450,7 +450,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
             jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel4Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(txt)
+                .addComponent(lblHasilPencarianKata)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(panelHasil, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(17, Short.MAX_VALUE))
@@ -591,8 +591,6 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     private javax.swing.JButton btnCariKata;
     private javax.swing.JButton btnReset;
     private javax.swing.JButton btnSimpanFile;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel6;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
@@ -600,6 +598,7 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel5;
     private javax.swing.JPanel jPanel9;
     private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JLabel lblHasilPencarianKata;
     private javax.swing.JLabel lblInput;
     private javax.swing.JLabel lblKalimat;
     private javax.swing.JLabel lblKarakter;
@@ -611,7 +610,9 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     private javax.swing.JLabel lblOutputKata;
     private javax.swing.JLabel lblOutputParagraf;
     private javax.swing.JLabel lblOutputPencarian;
+    private javax.swing.JLabel lblParagraf;
     private javax.swing.JLabel lblPencarian;
+    private javax.swing.JLabel lblPerhitungan;
     private javax.swing.JLabel lbluJdul;
     private javax.swing.JPanel panelHasil;
     private javax.swing.JPanel panelKarakter;
@@ -619,7 +620,6 @@ public class PenghitungKataFrame extends javax.swing.JFrame {
     private javax.swing.JPanel panelKata;
     private javax.swing.JPanel panelParagraf;
     private javax.swing.JPanel panelPencarian;
-    private javax.swing.JLabel txt;
     private javax.swing.JTextArea txtAreaInput;
     private javax.swing.JTextField txtPencarian;
     // End of variables declaration//GEN-END:variables
